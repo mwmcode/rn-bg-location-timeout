@@ -45,9 +45,9 @@ export function BackgroundLocationProvider() {
         console.log('initializing.....');
 
         const state = await BackgroundGeolocation.ready(ConfigObject);
-
+        console.log('ready ✅');
         if (!state.enabled) await BackgroundGeolocation.start();
-
+        console.log('started ✅');
         // -------
         // Timeout [Error: 408]
         // -------
