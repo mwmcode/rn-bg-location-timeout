@@ -13,7 +13,22 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.me.unnamable612.myapp"
+      "bundleIdentifier": "com.me.unnamable612.myapp",
+      "infoPlist": {
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "We use your location to show you relevant ",
+        "NSLocationWhenInUseUsageDescription": "Detect location to alert you about",
+        "NSMotionUsageDescription": "Detect location to alert you when...",
+        "UIBackgroundModes": [
+          "location",
+          "fetch",
+          "processing",
+          "remote-notification"
+        ],
+        "BGTaskSchedulerPermittedIdentifiers": [
+          "com.transistorsoft.fetch",
+          "com.transistorsoft.customtask"
+        ]
+      }
     },
     "android": {
       "adaptiveIcon": {
