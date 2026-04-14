@@ -53,7 +53,10 @@ export function BackgroundLocationProvider() {
         // -------
         const start = performance.now();
         console.log('calling getCurrentPosition...');
-        const newLocation = await BackgroundGeolocation.getCurrentPosition();
+        const newLocation = await BackgroundGeolocation.getCurrentPosition({
+          samples: 2,
+          persist: false
+        });
         const duration = performance.now() - start;
         console.log(`getCurrentPosition call took ${duration.toFixed(2)}ms`);
         setLocation(newLocation);

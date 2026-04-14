@@ -22,7 +22,7 @@ export default function App() {
   const requestLocationPermission = useCallback(async () => {
     await BackgroundGeolocation.setConfig(ConfigObject);
     let permission: AuthorizationStatus =
-      BackgroundGeolocation.AuthorizationStatus.NotDetermined;
+      BackgroundGeolocation.AUTHORIZATION_STATUS_NOT_DETERMINED;
 
     try {
       permission = await BackgroundGeolocation.requestPermission();

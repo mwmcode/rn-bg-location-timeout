@@ -14,7 +14,7 @@
     "expo-status-bar": "~55.0.5",
     "react": "19.2.0",
     "react-native": "0.83.4",
-    "react-native-background-geolocation": "^5.1.1"
+    "react-native-background-geolocation": "^4.19.4"
   },
   "devDependencies": {
     "@types/react": "~19.2.2",
